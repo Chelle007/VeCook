@@ -40,6 +40,62 @@ Backend:
 - Google Fit API
 - OpenAI API
 
+## 🚀Getting Started
+
+### Prerequisites
+- Python 3.7 or higher
+- A modern web browser (Chrome, Firefox, Safari, or Edge)
+- OpenAI API key
+
+### Backend Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/VeCook-fork.git
+   cd VeCook-fork/be
+   ```
+
+2. **Install Python dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Set up environment variables**
+   
+   Create a `.env` file in the `be/` directory with the following:
+   ```
+   OPENAI_API_KEY=your_openai_api_key_here
+   ```
+
+4. **Run the Flask backend**
+   ```bash
+   python app.py
+   ```
+   
+   The backend server will start on `http://localhost:5000`
+
+### Frontend Setup
+
+1. **Navigate to the frontend directory**
+   ```bash
+   cd ../fe
+   ```
+
+2. **Open with a local server**
+   
+   - **Using VS Code Live Server extension:**
+     Right-click on `index.html` and select "Open with Live Server"
+
+3. **Access the application**
+   
+   Open your browser and navigate to `http://127.0.0.1:5500/fe/` if using Live Server extension.
+
+### Usage Tips
+- 🎥 Allow camera access for hand gesture controls
+- 🤚 Raise your hand to activate AI assistance
+- 👉 Point right to go to the next step
+- 👈 Point left to go back to the previous step
+
 ## 👥Contributors
 - [**Michelle Chan (@Chelle007)**](https://github.com/Chelle007) — Backend Web Developer
 - [**Desmond (@desraymondz)**](https://github.com/desraymondz) — JavaScript and ml5.js Developer
